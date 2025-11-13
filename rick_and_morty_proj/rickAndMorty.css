@@ -1,0 +1,180 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(50, 50, 50);
+    margin: 0 200px;
+}
+
+#up{
+    position: fixed;
+    bottom: 2%;
+    right: 2%;
+    width: 40px;
+    height: 40px;
+    border-radius: 99%;
+    cursor: pointer;
+}
+
+#img_rickandmorty{
+    position: relative; 
+    left: 50%;
+    transform: translate(-50%);
+    width: 600px;
+    margin-bottom: 30px;
+}
+
+nav{
+    position: relative;
+    left: 50%;
+    top: 3%;
+    transform: translate(-50%);
+    width: 800px;
+    height: 45px;
+}
+
+nav > ul{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-align: center;
+}
+
+nav > ul > li{
+    display: inline-block;
+    
+}
+
+nav > ul > li > a{
+    color: white;
+    text-decoration: none;
+    padding-inline: 25px;
+    font-size: 30;
+    padding-bottom: 5px;
+}
+
+nav > ul > li > a:hover{
+    color: rgb(0, 179, 255);
+    
+}
+
+nav > ul > li > a.active{
+    color: rgb(0, 179, 255);
+    border-bottom: 3px solid white;
+}
+
+#loading{
+    display: none;
+    width: 20px;
+    height: 20px;
+    position: relative;
+    left: 50%;
+    top: 5%;
+    transform: translate(-50%);
+}
+
+#characters{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+    grid-column-gap: 20px;
+    position: relative;
+    top: 10%;
+    justify-content: center;
+    justify-items: center;
+    align-content: center;
+    align-items: center;
+    
+}
+
+@media screen and (max-width:500px) {
+    #characters{
+        grid-template-columns: 1fr;
+    }
+}
+
+h1{
+    position: relative;
+    text-align: center;
+    margin-top: 10%;
+}
+
+.character-card{
+    border: 2px solid;
+    border-radius: 5px;
+    margin-bottom: 30px;
+    background-color: rgb(0, 179, 255);
+}
+
+#character-img{
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom: 2px solid;
+}
+
+h2{
+    color: white;
+    text-align: center;
+    margin: 10px auto;
+    font-style: oblique;
+    width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+p{
+    margin: 5px 10px;
+    color: whitesmoke;
+}
+
+.button-container{
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    margin: 10px 0;
+}
+
+button{
+    width: 80px;
+    height: 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgb(0, 127, 198);
+    border: none;
+    color: whitesmoke;
+}
+
+button:hover{
+    background-color: rgb(0, 72, 159)
+}
+
+.details-content {
+    overflow: hidden;
+    transition: max-height 0.5s ease-out, padding 0.3s ease-out;
+    padding: 0 8px; 
+    background-color: rgb(0, 127, 198);
+    border-top: 1px solid #ddd;
+    width: 284px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.details-content.slide-down {
+    max-height: 100px; 
+    padding-top: 10px;
+}
+
+footer{
+    position: relative;
+    justify-content: end;
+    align-items: end;
+    text-align: center;
+    color: gray;
+    margin-top: 5%;
+}
+
+footer > span{
+    font-weight: bold;
+}
